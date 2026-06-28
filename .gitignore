@@ -1,0 +1,19 @@
+# Database (generate locally with `python setup_db.py`)
+*.db
+
+# Uploaded user/worker photos (runtime content, not source)
+static/uploads/*
+!static/uploads/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+instance/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
